@@ -1,0 +1,322 @@
+model,roc_auc,accuracy,precision,recall,f1,fold_fprs,fold_tprs,fold_aucs,fold_y_true,fold_probs,fold_importances,fold_feature_names,roc_curves,y_true_all,y_score_all,feature_importances_mean,feature_names
+Logistic Regression,0.5889859731771496,0.5384615384615384,0.48076923076923084,0.8125,0.5185714285714286,"[array([0.        , 0.04545455, 0.31818182, 0.31818182, 0.68181818,
+       0.68181818, 0.90909091, 0.90909091, 1.        , 1.        ]), array([0.        , 0.        , 0.        , 0.16666667, 0.16666667,
+       0.22222222, 0.22222222, 1.        ]), array([0.        , 0.        , 0.07142857, 0.07142857, 1.        ]), array([0.        , 0.05882353, 0.41176471, 0.41176471, 0.58823529,
+       0.58823529, 0.64705882, 0.64705882, 0.76470588, 0.76470588,
+       1.        , 1.        ])]","[array([0.  , 0.  , 0.  , 0.25, 0.25, 0.5 , 0.5 , 0.75, 0.75, 1.  ]), array([0.   , 0.125, 0.25 , 0.25 , 0.75 , 0.75 , 1.   , 1.   ]), array([0.        , 0.08333333, 0.08333333, 1.        , 1.        ]), array([0.        , 0.        , 0.        , 0.22222222, 0.22222222,
+       0.44444444, 0.44444444, 0.55555556, 0.55555556, 0.66666667,
+       0.66666667, 1.        ])]","[0.27272727272727276, 0.8611111111111112, 0.9345238095238095, 0.2875816993464052]","[array([0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 1, 1, 1,
+       0, 0, 0, 0]), array([1, 1, 1, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 1, 1, 1, 0, 0,
+       0, 0, 0, 0]), array([0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 1, 1, 1, 1, 1, 1, 1, 1,
+       1, 1, 0, 1]), array([1, 1, 0, 0, 0, 0, 1, 1, 1, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0,
+       0, 1, 1, 1])]","[array([0.70062818, 0.6646208 , 0.64404466, 0.64062457, 0.67059987,
+       0.67986864, 0.65090483, 0.69605057, 0.75728774, 0.82666866,
+       0.73947298, 0.75140303, 0.63447116, 0.56845481, 0.59519812,
+       0.676518  , 0.70677317, 0.73627755, 0.56336878, 0.60006881,
+       0.67056831, 0.74680247, 0.80966542, 0.85496014, 0.86096101,
+       0.8342332 ]), array([0.39375437, 0.35661183, 0.31681334, 0.34432595, 0.27898735,
+       0.27627782, 0.31150779, 0.26777654, 0.2055735 , 0.23864758,
+       0.28953074, 0.29204943, 0.25700281, 0.1865446 , 0.19544141,
+       0.23449357, 0.33884979, 0.44502753, 0.62093745, 0.64298049,
+       0.58821694, 0.52536586, 0.44960155, 0.31262633, 0.34332826,
+       0.311144  ]), array([0.26402974, 0.22880911, 0.22873802, 0.24536026, 0.25141234,
+       0.25793462, 0.26512709, 0.29050334, 0.29066919, 0.35218172,
+       0.38746639, 0.3923314 , 0.4530773 , 0.50460889, 0.50838157,
+       0.60270015, 0.61040032, 0.57016174, 0.52332761, 0.50791714,
+       0.83025084, 0.80710781, 0.92211956, 0.93667401, 0.97310388,
+       0.98175312]), array([0.99149191, 0.99455069, 0.99745914, 0.9980595 , 0.9990219 ,
+       0.9990024 , 0.99847182, 0.99890486, 0.99911998, 0.99895536,
+       0.99886839, 0.99867376, 0.99856091, 0.99897528, 0.9993833 ,
+       0.99968522, 0.99978967, 0.99972813, 0.99982383, 0.9997788 ,
+       0.99932222, 0.99808138, 0.99813016, 0.99927683, 0.99873306,
+       0.99460701])]","[array([0.04429741, 0.07163594, 0.08484598, 0.08836595, 0.10241348,
+       0.02430346, 0.25591197, 0.05281357, 0.11078815, 0.00759007,
+       0.08421226, 0.1162235 , 0.11341959, 0.0298133 , 0.09700116,
+       0.28647547, 0.10850141, 0.05017853, 0.29254001, 0.15704779,
+       0.13537228, 0.03235474, 0.03264139, 0.18680221, 0.1446872 ,
+       0.08475896, 0.33994405, 0.00674317, 0.08828049, 0.02566029,
+       0.38360998, 0.09625098, 0.05780177, 0.18067281, 0.35272785,
+       0.35272785, 0.35272785, 0.04313109, 0.        , 0.05659118,
+       0.0772319 , 0.19341007, 0.04081168, 0.00899541, 0.02270557,
+       0.22269206, 0.1720339 , 0.14435507, 0.08234307, 0.0510086 ]), array([0.07328843, 0.11521324, 0.13805953, 0.08336244, 0.11565621,
+       0.09924897, 0.22725671, 0.11140633, 0.04710139, 0.07604578,
+       0.01627348, 0.19000506, 0.28342948, 0.11074977, 0.15553892,
+       0.17801385, 0.12880457, 0.13781881, 0.00584423, 0.16652388,
+       0.13129579, 0.01270676, 0.23803979, 0.16113994, 0.19524451,
+       0.05795984, 0.2212127 , 0.06009137, 0.1564916 , 0.08265228,
+       0.2375591 , 0.02368954, 0.16783076, 0.08645182, 0.41321041,
+       0.41321041, 0.41321041, 0.10726556, 0.08466686, 0.140822  ,
+       0.01848252, 0.09184787, 0.03264022, 0.01645838, 0.00429503,
+       0.18475421, 0.19030606, 0.15201002, 0.06984275, 0.0683193 ]), array([0.04685024, 0.11400222, 0.15794129, 0.1653661 , 0.16531308,
+       0.09464198, 0.20111874, 0.07205435, 0.07696703, 0.08196146,
+       0.02881578, 0.20175514, 0.47629759, 0.11282734, 0.19176612,
+       0.14099329, 0.06991478, 0.04599497, 0.00322983, 0.16054083,
+       0.10247967, 0.00616262, 0.12716362, 0.15083536, 0.17761907,
+       0.03410492, 0.28507118, 0.12033025, 0.1034096 , 0.12053311,
+       0.18135665, 0.08002025, 0.18568813, 0.0471839 , 0.14315915,
+       0.42118425, 0.42118425, 0.42118425, 0.04411239, 0.        ,
+       0.06653576, 0.12850444, 0.05633009, 0.0606844 , 0.05110341,
+       0.08053559, 0.06311156, 0.26028113, 0.21340878, 0.16545313,
+       0.11976976, 0.07297589]), array([0.02048344, 0.16117195, 0.22757668, 0.21423865, 0.1745894 ,
+       0.05198325, 0.19433774, 0.03929289, 0.09879661, 0.06053424,
+       0.024096  , 0.21125031, 0.48865987, 0.11960104, 0.20322424,
+       0.08716016, 0.05733149, 0.05004729, 0.02275187, 0.14025275,
+       0.0180075 , 0.04986068, 0.10887149, 0.16473441, 0.20787759,
+       0.06405821, 0.35091568, 0.18512061, 0.0589532 , 0.14062286,
+       0.19003756, 0.00222847, 0.22256716, 0.03641269, 0.07448881,
+       0.31857526, 0.31857526, 0.31857526, 0.35188969, 0.05702743,
+       0.11327024, 0.05515183, 0.13478805, 0.07121454, 0.02262173,
+       0.17398497, 0.10022033, 0.26458727, 0.22472077, 0.18174375,
+       0.15372827, 0.06036911])]","[['n_nodes', 'n_edges', 'density', 'giant_component_ratio', 'avg_clustering', 'avg_shortest_path_length', 'degree_entropy', 'lambda_max', 'lambda_2', 'lambda_gap', 'spectral_fragility', 'mean_abs_corr', 'std_corr', 'corr_entropy', 'cds_mean_last', 'cds_mean_change_window', 'cds_dispersion_last', 'cds_tail_p90_last', 'inflation_rate_USA', 'inflation_rate_ECB', 'inflation_rate_SWITZERLAND', 'inflation_rate_JAPAN', 'inflation_rate_CHINA', 'inflation_rate_ITALY', 'inflation_rate_BD', 'inflation_rate_FRANCE', 'unemployment_rate_ITALY', 'unemployment_rate_USA', 'unemployment_rate_SWITZERLAND', 'unemployment_rate_BD', 'unemployment_rate_FRANCE', 'unemployment_rate_UK', 'unemployment_rate_JAPAN', 'interest_rate_USA', 'interest_rate_ITALY', 'interest_rate_FRANCE', 'interest_rate_BD', 'interest_rate_ECB', 'interest_rate_CHINA', 'market_indices_S&P 500 COMPOSITE - PRICE INDEX', 'market_indices_FTSE 100 - PRICE INDEX', 'market_indices_NIKKEI 225 STOCK AVERAGE - PRICE INDEX', 'market_indices_EURO STOXX 50 - PRICE INDEX', 'market_indices_HANG SENG - PRICE INDEX', 'market_indices_MSCI EM U$ - PRICE INDEX', 'lambda_max_diff1', 'density_diff1', 'corr_entropy_diff1', 'mean_abs_corr_diff1', 'macro_PC1'], ['n_nodes', 'n_edges', 'density', 'giant_component_ratio', 'avg_clustering', 'avg_shortest_path_length', 'degree_entropy', 'lambda_max', 'lambda_2', 'lambda_gap', 'spectral_fragility', 'mean_abs_corr', 'std_corr', 'corr_entropy', 'cds_mean_last', 'cds_mean_change_window', 'cds_dispersion_last', 'cds_tail_p90_last', 'inflation_rate_USA', 'inflation_rate_ECB', 'inflation_rate_SWITZERLAND', 'inflation_rate_JAPAN', 'inflation_rate_CHINA', 'inflation_rate_ITALY', 'inflation_rate_BD', 'inflation_rate_FRANCE', 'unemployment_rate_ITALY', 'unemployment_rate_USA', 'unemployment_rate_SWITZERLAND', 'unemployment_rate_BD', 'unemployment_rate_FRANCE', 'unemployment_rate_UK', 'unemployment_rate_JAPAN', 'interest_rate_USA', 'interest_rate_ITALY', 'interest_rate_FRANCE', 'interest_rate_BD', 'interest_rate_ECB', 'interest_rate_CHINA', 'market_indices_S&P 500 COMPOSITE - PRICE INDEX', 'market_indices_FTSE 100 - PRICE INDEX', 'market_indices_NIKKEI 225 STOCK AVERAGE - PRICE INDEX', 'market_indices_EURO STOXX 50 - PRICE INDEX', 'market_indices_HANG SENG - PRICE INDEX', 'market_indices_MSCI EM U$ - PRICE INDEX', 'lambda_max_diff1', 'density_diff1', 'corr_entropy_diff1', 'mean_abs_corr_diff1', 'macro_PC1'], ['n_nodes', 'n_edges', 'density', 'giant_component_ratio', 'avg_clustering', 'avg_shortest_path_length', 'degree_entropy', 'lambda_max', 'lambda_2', 'lambda_gap', 'spectral_fragility', 'mean_abs_corr', 'std_corr', 'corr_entropy', 'cds_mean_last', 'cds_mean_change_window', 'cds_dispersion_last', 'cds_tail_p90_last', 'inflation_rate_USA', 'inflation_rate_ECB', 'inflation_rate_SWITZERLAND', 'inflation_rate_JAPAN', 'inflation_rate_CHINA', 'inflation_rate_ITALY', 'inflation_rate_BD', 'inflation_rate_FRANCE', 'unemployment_rate_ITALY', 'unemployment_rate_USA', 'unemployment_rate_SWITZERLAND', 'unemployment_rate_BD', 'unemployment_rate_FRANCE', 'unemployment_rate_UK', 'unemployment_rate_JAPAN', 'unemployment_rate_CHINA', 'interest_rate_USA', 'interest_rate_ITALY', 'interest_rate_FRANCE', 'interest_rate_BD', 'interest_rate_ECB', 'interest_rate_SWITZERLAND', 'interest_rate_CHINA', 'market_indices_S&P 500 COMPOSITE - PRICE INDEX', 'market_indices_FTSE 100 - PRICE INDEX', 'market_indices_NIKKEI 225 STOCK AVERAGE - PRICE INDEX', 'market_indices_EURO STOXX 50 - PRICE INDEX', 'market_indices_HANG SENG - PRICE INDEX', 'market_indices_MSCI EM U$ - PRICE INDEX', 'lambda_max_diff1', 'density_diff1', 'corr_entropy_diff1', 'mean_abs_corr_diff1', 'macro_PC1'], ['n_nodes', 'n_edges', 'density', 'giant_component_ratio', 'avg_clustering', 'avg_shortest_path_length', 'degree_entropy', 'lambda_max', 'lambda_2', 'lambda_gap', 'spectral_fragility', 'mean_abs_corr', 'std_corr', 'corr_entropy', 'cds_mean_last', 'cds_mean_change_window', 'cds_dispersion_last', 'cds_tail_p90_last', 'inflation_rate_USA', 'inflation_rate_ECB', 'inflation_rate_SWITZERLAND', 'inflation_rate_JAPAN', 'inflation_rate_CHINA', 'inflation_rate_ITALY', 'inflation_rate_BD', 'inflation_rate_FRANCE', 'unemployment_rate_ITALY', 'unemployment_rate_USA', 'unemployment_rate_SWITZERLAND', 'unemployment_rate_BD', 'unemployment_rate_FRANCE', 'unemployment_rate_UK', 'unemployment_rate_JAPAN', 'unemployment_rate_CHINA', 'interest_rate_USA', 'interest_rate_ITALY', 'interest_rate_FRANCE', 'interest_rate_BD', 'interest_rate_ECB', 'interest_rate_SWITZERLAND', 'interest_rate_CHINA', 'market_indices_S&P 500 COMPOSITE - PRICE INDEX', 'market_indices_FTSE 100 - PRICE INDEX', 'market_indices_NIKKEI 225 STOCK AVERAGE - PRICE INDEX', 'market_indices_EURO STOXX 50 - PRICE INDEX', 'market_indices_HANG SENG - PRICE INDEX', 'market_indices_MSCI EM U$ - PRICE INDEX', 'lambda_max_diff1', 'density_diff1', 'corr_entropy_diff1', 'mean_abs_corr_diff1', 'macro_PC1']]","[{'fpr': array([0.        , 0.04545455, 0.31818182, 0.31818182, 0.68181818,
+       0.68181818, 0.90909091, 0.90909091, 1.        , 1.        ]), 'tpr': array([0.  , 0.  , 0.  , 0.25, 0.25, 0.5 , 0.5 , 0.75, 0.75, 1.  ]), 'auc': 0.27272727272727276}, {'fpr': array([0.        , 0.        , 0.        , 0.16666667, 0.16666667,
+       0.22222222, 0.22222222, 1.        ]), 'tpr': array([0.   , 0.125, 0.25 , 0.25 , 0.75 , 0.75 , 1.   , 1.   ]), 'auc': 0.8611111111111112}, {'fpr': array([0.        , 0.        , 0.07142857, 0.07142857, 1.        ]), 'tpr': array([0.        , 0.08333333, 0.08333333, 1.        , 1.        ]), 'auc': 0.9345238095238095}, {'fpr': array([0.        , 0.05882353, 0.41176471, 0.41176471, 0.58823529,
+       0.58823529, 0.64705882, 0.64705882, 0.76470588, 0.76470588,
+       1.        , 1.        ]), 'tpr': array([0.        , 0.        , 0.        , 0.22222222, 0.22222222,
+       0.44444444, 0.44444444, 0.55555556, 0.55555556, 0.66666667,
+       0.66666667, 1.        ]), 'auc': 0.2875816993464052}]","[0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 1 1 1 1 0 0 0 0 1 1 1 1 0 0 0 0 0 0 0
+ 0 0 0 0 0 1 1 1 1 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 1 1 1 1 1 1 1 1 1
+ 1 1 0 1 1 1 0 0 0 0 1 1 1 1 0 0 0 0 0 0 0 0 0 0 0 0 0 1 1 1]","[0.70062818 0.6646208  0.64404466 0.64062457 0.67059987 0.67986864
+ 0.65090483 0.69605057 0.75728774 0.82666866 0.73947298 0.75140303
+ 0.63447116 0.56845481 0.59519812 0.676518   0.70677317 0.73627755
+ 0.56336878 0.60006881 0.67056831 0.74680247 0.80966542 0.85496014
+ 0.86096101 0.8342332  0.39375437 0.35661183 0.31681334 0.34432595
+ 0.27898735 0.27627782 0.31150779 0.26777654 0.2055735  0.23864758
+ 0.28953074 0.29204943 0.25700281 0.1865446  0.19544141 0.23449357
+ 0.33884979 0.44502753 0.62093745 0.64298049 0.58821694 0.52536586
+ 0.44960155 0.31262633 0.34332826 0.311144   0.26402974 0.22880911
+ 0.22873802 0.24536026 0.25141234 0.25793462 0.26512709 0.29050334
+ 0.29066919 0.35218172 0.38746639 0.3923314  0.4530773  0.50460889
+ 0.50838157 0.60270015 0.61040032 0.57016174 0.52332761 0.50791714
+ 0.83025084 0.80710781 0.92211956 0.93667401 0.97310388 0.98175312
+ 0.99149191 0.99455069 0.99745914 0.9980595  0.9990219  0.9990024
+ 0.99847182 0.99890486 0.99911998 0.99895536 0.99886839 0.99867376
+ 0.99856091 0.99897528 0.9993833  0.99968522 0.99978967 0.99972813
+ 0.99982383 0.9997788  0.99932222 0.99808138 0.99813016 0.99927683
+ 0.99873306 0.99460701]","[0.05879292 0.09342459 0.11145276 0.0858642  0.10903484 0.06177622
+ 0.24158434 0.08210995 0.07894477 0.04181792 0.05024287 0.15311428
+ 0.19842453 0.07028154 0.12627004 0.23224466 0.11865299 0.09399867
+ 0.14919212 0.16178583 0.13333404 0.02253075 0.13534059 0.17397107
+ 0.16996586 0.0713594  0.28057837 0.03341727 0.12238604 0.05415628
+ 0.31058454 0.05997026 0.11281627 0.13356232 0.38296913 0.38296913
+ 0.38296913 0.07519833 0.04233343 0.09870659 0.04785721 0.14262897
+ 0.03672595 0.01272689 0.0135003  0.20372314 0.18116998 0.14818255
+ 0.07609291 0.05966395]","['n_nodes', 'n_edges', 'density', 'giant_component_ratio', 'avg_clustering', 'avg_shortest_path_length', 'degree_entropy', 'lambda_max', 'lambda_2', 'lambda_gap', 'spectral_fragility', 'mean_abs_corr', 'std_corr', 'corr_entropy', 'cds_mean_last', 'cds_mean_change_window', 'cds_dispersion_last', 'cds_tail_p90_last', 'inflation_rate_USA', 'inflation_rate_ECB', 'inflation_rate_SWITZERLAND', 'inflation_rate_JAPAN', 'inflation_rate_CHINA', 'inflation_rate_ITALY', 'inflation_rate_BD', 'inflation_rate_FRANCE', 'unemployment_rate_ITALY', 'unemployment_rate_USA', 'unemployment_rate_SWITZERLAND', 'unemployment_rate_BD', 'unemployment_rate_FRANCE', 'unemployment_rate_UK', 'unemployment_rate_JAPAN', 'interest_rate_USA', 'interest_rate_ITALY', 'interest_rate_FRANCE', 'interest_rate_BD', 'interest_rate_ECB', 'interest_rate_CHINA', 'market_indices_S&P 500 COMPOSITE - PRICE INDEX', 'market_indices_FTSE 100 - PRICE INDEX', 'market_indices_NIKKEI 225 STOCK AVERAGE - PRICE INDEX', 'market_indices_EURO STOXX 50 - PRICE INDEX', 'market_indices_HANG SENG - PRICE INDEX', 'market_indices_MSCI EM U$ - PRICE INDEX', 'lambda_max_diff1', 'density_diff1', 'corr_entropy_diff1', 'mean_abs_corr_diff1', 'macro_PC1']"
+Random Forest,0.6099890713861302,0.5865384615384616,0.3087606837606838,0.41666666666666663,0.319047619047619,"[array([0.        , 0.04545455, 0.59090909, 0.59090909, 0.63636364,
+       0.63636364, 0.81818182, 0.90909091, 1.        ]), array([0.        , 0.        , 0.11111111, 0.16666667, 0.27777778,
+       0.27777778, 0.66666667, 0.66666667, 0.72222222, 0.72222222,
+       0.77777778, 0.83333333, 0.83333333, 0.88888889, 0.88888889,
+       1.        ]), array([0.        , 0.        , 0.07142857, 0.07142857, 0.14285714,
+       0.14285714, 0.35714286, 0.35714286, 0.5       , 1.        ]), array([0.        , 0.05882353, 0.11764706, 0.11764706, 0.11764706,
+       0.17647059, 0.17647059, 0.29411765, 0.47058824, 0.52941176,
+       0.76470588, 0.76470588, 0.82352941, 0.94117647, 1.        ])]","[array([0.  , 0.  , 0.  , 0.5 , 0.75, 1.  , 1.  , 1.  , 1.  ]), array([0.   , 0.125, 0.125, 0.25 , 0.25 , 0.375, 0.375, 0.5  , 0.5  ,
+       0.625, 0.75 , 0.75 , 0.875, 0.875, 1.   , 1.   ]), array([0.        , 0.08333333, 0.08333333, 0.66666667, 0.66666667,
+       0.75      , 0.75      , 1.        , 1.        , 1.        ]), array([0.        , 0.        , 0.        , 0.22222222, 0.44444444,
+       0.44444444, 0.66666667, 0.66666667, 0.77777778, 0.88888889,
+       0.88888889, 1.        , 1.        , 1.        , 1.        ])]","[0.39204545454545453, 0.4652777777777778, 0.8571428571428572, 0.7254901960784313]","[array([0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 1, 1, 1,
+       0, 0, 0, 0]), array([1, 1, 1, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 1, 1, 1, 0, 0,
+       0, 0, 0, 0]), array([0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 1, 1, 1, 1, 1, 1, 1, 1,
+       1, 1, 0, 1]), array([1, 1, 0, 0, 0, 0, 1, 1, 1, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0,
+       0, 1, 1, 1])]","[array([0.19  , 0.2325, 0.6325, 0.6075, 0.62  , 0.7025, 0.4025, 0.7075,
+       0.72  , 0.7   , 0.43  , 0.3625, 0.2975, 0.24  , 0.2325, 0.2225,
+       0.3   , 0.32  , 0.355 , 0.3725, 0.3625, 0.38  , 0.4225, 0.4525,
+       0.57  , 0.5325]), array([0.11  , 0.1175, 0.105 , 0.15  , 0.0825, 0.075 , 0.1075, 0.1275,
+       0.1325, 0.1375, 0.11  , 0.135 , 0.1   , 0.1475, 0.165 , 0.1425,
+       0.0925, 0.13  , 0.165 , 0.28  , 0.2125, 0.14  , 0.1625, 0.145 ,
+       0.1575, 0.185 ]), array([0.09  , 0.2775, 0.2925, 0.3025, 0.3525, 0.3175, 0.3625, 0.3775,
+       0.3775, 0.4425, 0.4675, 0.435 , 0.49  , 0.5   , 0.5675, 0.5325,
+       0.55  , 0.6125, 0.505 , 0.4125, 0.4   , 0.43  , 0.5225, 0.47  ,
+       0.63  , 0.6475]), array([0.71  , 0.7325, 0.655 , 0.685 , 0.8075, 0.81  , 0.805 , 0.805 ,
+       0.7975, 0.7575, 0.75  , 0.71  , 0.7   , 0.675 , 0.7075, 0.72  ,
+       0.725 , 0.7025, 0.71  , 0.71  , 0.695 , 0.69  , 0.675 , 0.6875,
+       0.7075, 0.74  ])]","[array([0.00585738, 0.00789004, 0.01382826, 0.0271774 , 0.00969057,
+       0.02200639, 0.02501272, 0.00749123, 0.00771655, 0.0129738 ,
+       0.00954683, 0.01519076, 0.00907975, 0.01713874, 0.00898605,
+       0.039491  , 0.01065962, 0.01006718, 0.01986024, 0.01220274,
+       0.03185323, 0.01343215, 0.0194883 , 0.01214807, 0.01046359,
+       0.01703539, 0.02928257, 0.01099682, 0.01454037, 0.01492439,
+       0.05760103, 0.00809761, 0.01081026, 0.01143198, 0.04254176,
+       0.06573934, 0.05372963, 0.01298864, 0.        , 0.00960823,
+       0.00917184, 0.01947383, 0.01196529, 0.00823867, 0.0180193 ,
+       0.08253616, 0.03303413, 0.02480664, 0.02848306, 0.02569047]), array([0.00904639, 0.01395436, 0.02070069, 0.02003663, 0.01231829,
+       0.01436267, 0.02070396, 0.01281664, 0.01239113, 0.01323804,
+       0.0114347 , 0.02121341, 0.01659612, 0.01704288, 0.01091997,
+       0.03081489, 0.01374929, 0.01422889, 0.0168488 , 0.0105523 ,
+       0.02027303, 0.0251657 , 0.03509836, 0.01214822, 0.01464283,
+       0.01468508, 0.02901422, 0.00952154, 0.02412031, 0.01777639,
+       0.03970412, 0.00876619, 0.0154942 , 0.00596287, 0.05078977,
+       0.0583435 , 0.05281936, 0.01519275, 0.01154313, 0.01153101,
+       0.01236969, 0.01427413, 0.01411388, 0.01375945, 0.03236488,
+       0.03772914, 0.02114344, 0.01778182, 0.02091266, 0.02998829]), array([0.00473117, 0.01215012, 0.02264372, 0.01625727, 0.01317934,
+       0.01607769, 0.01727396, 0.01288323, 0.01147629, 0.01398157,
+       0.01011293, 0.02429042, 0.02471622, 0.02188149, 0.01870386,
+       0.03669053, 0.01444658, 0.0167633 , 0.01669128, 0.01324237,
+       0.0251171 , 0.02479734, 0.02698206, 0.01288962, 0.01401951,
+       0.01789975, 0.03056096, 0.00916921, 0.01135047, 0.0137258 ,
+       0.02469639, 0.0079117 , 0.01254269, 0.02062864, 0.00498809,
+       0.04181487, 0.04130015, 0.03690054, 0.00788198, 0.        ,
+       0.03316531, 0.01259188, 0.01043458, 0.01394975, 0.01612451,
+       0.01215557, 0.02698404, 0.05826556, 0.02335446, 0.01481744,
+       0.03477388, 0.02001285]), array([0.00348699, 0.01675989, 0.0289249 , 0.01274417, 0.01326971,
+       0.01675001, 0.0158324 , 0.01501546, 0.01433155, 0.01480779,
+       0.01252908, 0.03634829, 0.02152757, 0.02126487, 0.01234962,
+       0.03076845, 0.01104998, 0.01097504, 0.01565458, 0.01163163,
+       0.01943438, 0.01825837, 0.02594674, 0.01439179, 0.0125381 ,
+       0.02313051, 0.04544279, 0.01114994, 0.01304232, 0.00913437,
+       0.02874606, 0.01336686, 0.01373038, 0.02104758, 0.00575938,
+       0.02515167, 0.03345978, 0.0300657 , 0.04966421, 0.02243913,
+       0.01321026, 0.01168136, 0.00746772, 0.01298673, 0.01043002,
+       0.02042165, 0.01952319, 0.04563257, 0.01852209, 0.01529602,
+       0.02753402, 0.02537233])]","[['n_nodes', 'n_edges', 'density', 'giant_component_ratio', 'avg_clustering', 'avg_shortest_path_length', 'degree_entropy', 'lambda_max', 'lambda_2', 'lambda_gap', 'spectral_fragility', 'mean_abs_corr', 'std_corr', 'corr_entropy', 'cds_mean_last', 'cds_mean_change_window', 'cds_dispersion_last', 'cds_tail_p90_last', 'inflation_rate_USA', 'inflation_rate_ECB', 'inflation_rate_SWITZERLAND', 'inflation_rate_JAPAN', 'inflation_rate_CHINA', 'inflation_rate_ITALY', 'inflation_rate_BD', 'inflation_rate_FRANCE', 'unemployment_rate_ITALY', 'unemployment_rate_USA', 'unemployment_rate_SWITZERLAND', 'unemployment_rate_BD', 'unemployment_rate_FRANCE', 'unemployment_rate_UK', 'unemployment_rate_JAPAN', 'interest_rate_USA', 'interest_rate_ITALY', 'interest_rate_FRANCE', 'interest_rate_BD', 'interest_rate_ECB', 'interest_rate_CHINA', 'market_indices_S&P 500 COMPOSITE - PRICE INDEX', 'market_indices_FTSE 100 - PRICE INDEX', 'market_indices_NIKKEI 225 STOCK AVERAGE - PRICE INDEX', 'market_indices_EURO STOXX 50 - PRICE INDEX', 'market_indices_HANG SENG - PRICE INDEX', 'market_indices_MSCI EM U$ - PRICE INDEX', 'lambda_max_diff1', 'density_diff1', 'corr_entropy_diff1', 'mean_abs_corr_diff1', 'macro_PC1'], ['n_nodes', 'n_edges', 'density', 'giant_component_ratio', 'avg_clustering', 'avg_shortest_path_length', 'degree_entropy', 'lambda_max', 'lambda_2', 'lambda_gap', 'spectral_fragility', 'mean_abs_corr', 'std_corr', 'corr_entropy', 'cds_mean_last', 'cds_mean_change_window', 'cds_dispersion_last', 'cds_tail_p90_last', 'inflation_rate_USA', 'inflation_rate_ECB', 'inflation_rate_SWITZERLAND', 'inflation_rate_JAPAN', 'inflation_rate_CHINA', 'inflation_rate_ITALY', 'inflation_rate_BD', 'inflation_rate_FRANCE', 'unemployment_rate_ITALY', 'unemployment_rate_USA', 'unemployment_rate_SWITZERLAND', 'unemployment_rate_BD', 'unemployment_rate_FRANCE', 'unemployment_rate_UK', 'unemployment_rate_JAPAN', 'interest_rate_USA', 'interest_rate_ITALY', 'interest_rate_FRANCE', 'interest_rate_BD', 'interest_rate_ECB', 'interest_rate_CHINA', 'market_indices_S&P 500 COMPOSITE - PRICE INDEX', 'market_indices_FTSE 100 - PRICE INDEX', 'market_indices_NIKKEI 225 STOCK AVERAGE - PRICE INDEX', 'market_indices_EURO STOXX 50 - PRICE INDEX', 'market_indices_HANG SENG - PRICE INDEX', 'market_indices_MSCI EM U$ - PRICE INDEX', 'lambda_max_diff1', 'density_diff1', 'corr_entropy_diff1', 'mean_abs_corr_diff1', 'macro_PC1'], ['n_nodes', 'n_edges', 'density', 'giant_component_ratio', 'avg_clustering', 'avg_shortest_path_length', 'degree_entropy', 'lambda_max', 'lambda_2', 'lambda_gap', 'spectral_fragility', 'mean_abs_corr', 'std_corr', 'corr_entropy', 'cds_mean_last', 'cds_mean_change_window', 'cds_dispersion_last', 'cds_tail_p90_last', 'inflation_rate_USA', 'inflation_rate_ECB', 'inflation_rate_SWITZERLAND', 'inflation_rate_JAPAN', 'inflation_rate_CHINA', 'inflation_rate_ITALY', 'inflation_rate_BD', 'inflation_rate_FRANCE', 'unemployment_rate_ITALY', 'unemployment_rate_USA', 'unemployment_rate_SWITZERLAND', 'unemployment_rate_BD', 'unemployment_rate_FRANCE', 'unemployment_rate_UK', 'unemployment_rate_JAPAN', 'unemployment_rate_CHINA', 'interest_rate_USA', 'interest_rate_ITALY', 'interest_rate_FRANCE', 'interest_rate_BD', 'interest_rate_ECB', 'interest_rate_SWITZERLAND', 'interest_rate_CHINA', 'market_indices_S&P 500 COMPOSITE - PRICE INDEX', 'market_indices_FTSE 100 - PRICE INDEX', 'market_indices_NIKKEI 225 STOCK AVERAGE - PRICE INDEX', 'market_indices_EURO STOXX 50 - PRICE INDEX', 'market_indices_HANG SENG - PRICE INDEX', 'market_indices_MSCI EM U$ - PRICE INDEX', 'lambda_max_diff1', 'density_diff1', 'corr_entropy_diff1', 'mean_abs_corr_diff1', 'macro_PC1'], ['n_nodes', 'n_edges', 'density', 'giant_component_ratio', 'avg_clustering', 'avg_shortest_path_length', 'degree_entropy', 'lambda_max', 'lambda_2', 'lambda_gap', 'spectral_fragility', 'mean_abs_corr', 'std_corr', 'corr_entropy', 'cds_mean_last', 'cds_mean_change_window', 'cds_dispersion_last', 'cds_tail_p90_last', 'inflation_rate_USA', 'inflation_rate_ECB', 'inflation_rate_SWITZERLAND', 'inflation_rate_JAPAN', 'inflation_rate_CHINA', 'inflation_rate_ITALY', 'inflation_rate_BD', 'inflation_rate_FRANCE', 'unemployment_rate_ITALY', 'unemployment_rate_USA', 'unemployment_rate_SWITZERLAND', 'unemployment_rate_BD', 'unemployment_rate_FRANCE', 'unemployment_rate_UK', 'unemployment_rate_JAPAN', 'unemployment_rate_CHINA', 'interest_rate_USA', 'interest_rate_ITALY', 'interest_rate_FRANCE', 'interest_rate_BD', 'interest_rate_ECB', 'interest_rate_SWITZERLAND', 'interest_rate_CHINA', 'market_indices_S&P 500 COMPOSITE - PRICE INDEX', 'market_indices_FTSE 100 - PRICE INDEX', 'market_indices_NIKKEI 225 STOCK AVERAGE - PRICE INDEX', 'market_indices_EURO STOXX 50 - PRICE INDEX', 'market_indices_HANG SENG - PRICE INDEX', 'market_indices_MSCI EM U$ - PRICE INDEX', 'lambda_max_diff1', 'density_diff1', 'corr_entropy_diff1', 'mean_abs_corr_diff1', 'macro_PC1']]","[{'fpr': array([0.        , 0.04545455, 0.59090909, 0.59090909, 0.63636364,
+       0.63636364, 0.81818182, 0.90909091, 1.        ]), 'tpr': array([0.  , 0.  , 0.  , 0.5 , 0.75, 1.  , 1.  , 1.  , 1.  ]), 'auc': 0.39204545454545453}, {'fpr': array([0.        , 0.        , 0.11111111, 0.16666667, 0.27777778,
+       0.27777778, 0.66666667, 0.66666667, 0.72222222, 0.72222222,
+       0.77777778, 0.83333333, 0.83333333, 0.88888889, 0.88888889,
+       1.        ]), 'tpr': array([0.   , 0.125, 0.125, 0.25 , 0.25 , 0.375, 0.375, 0.5  , 0.5  ,
+       0.625, 0.75 , 0.75 , 0.875, 0.875, 1.   , 1.   ]), 'auc': 0.4652777777777778}, {'fpr': array([0.        , 0.        , 0.07142857, 0.07142857, 0.14285714,
+       0.14285714, 0.35714286, 0.35714286, 0.5       , 1.        ]), 'tpr': array([0.        , 0.08333333, 0.08333333, 0.66666667, 0.66666667,
+       0.75      , 0.75      , 1.        , 1.        , 1.        ]), 'auc': 0.8571428571428572}, {'fpr': array([0.        , 0.05882353, 0.11764706, 0.11764706, 0.11764706,
+       0.17647059, 0.17647059, 0.29411765, 0.47058824, 0.52941176,
+       0.76470588, 0.76470588, 0.82352941, 0.94117647, 1.        ]), 'tpr': array([0.        , 0.        , 0.        , 0.22222222, 0.44444444,
+       0.44444444, 0.66666667, 0.66666667, 0.77777778, 0.88888889,
+       0.88888889, 1.        , 1.        , 1.        , 1.        ]), 'auc': 0.7254901960784313}]","[0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 1 1 1 1 0 0 0 0 1 1 1 1 0 0 0 0 0 0 0
+ 0 0 0 0 0 1 1 1 1 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 1 1 1 1 1 1 1 1 1
+ 1 1 0 1 1 1 0 0 0 0 1 1 1 1 0 0 0 0 0 0 0 0 0 0 0 0 0 1 1 1]","[0.19   0.2325 0.6325 0.6075 0.62   0.7025 0.4025 0.7075 0.72   0.7
+ 0.43   0.3625 0.2975 0.24   0.2325 0.2225 0.3    0.32   0.355  0.3725
+ 0.3625 0.38   0.4225 0.4525 0.57   0.5325 0.11   0.1175 0.105  0.15
+ 0.0825 0.075  0.1075 0.1275 0.1325 0.1375 0.11   0.135  0.1    0.1475
+ 0.165  0.1425 0.0925 0.13   0.165  0.28   0.2125 0.14   0.1625 0.145
+ 0.1575 0.185  0.09   0.2775 0.2925 0.3025 0.3525 0.3175 0.3625 0.3775
+ 0.3775 0.4425 0.4675 0.435  0.49   0.5    0.5675 0.5325 0.55   0.6125
+ 0.505  0.4125 0.4    0.43   0.5225 0.47   0.63   0.6475 0.71   0.7325
+ 0.655  0.685  0.8075 0.81   0.805  0.805  0.7975 0.7575 0.75   0.71
+ 0.7    0.675  0.7075 0.72   0.725  0.7025 0.71   0.71   0.695  0.69
+ 0.675  0.6875 0.7075 0.74  ]","[0.00745188 0.0109222  0.01726447 0.02360701 0.01100443 0.01818453
+ 0.02285834 0.01015393 0.01005384 0.01310592 0.01049077 0.01820209
+ 0.01283794 0.01709081 0.00995301 0.03515294 0.01220446 0.01214804
+ 0.01835452 0.01137752 0.02606313 0.01929893 0.02729333 0.01214814
+ 0.01255321 0.01586024 0.02914839 0.01025918 0.01933034 0.01635039
+ 0.04865257 0.0084319  0.01315223 0.00869743 0.04666576 0.06204142
+ 0.0532745  0.0140907  0.00577157 0.01056962 0.01077076 0.01687398
+ 0.01303959 0.01099906 0.02519209 0.06013265 0.02708879 0.02129423
+ 0.02469786 0.02783938]","['n_nodes', 'n_edges', 'density', 'giant_component_ratio', 'avg_clustering', 'avg_shortest_path_length', 'degree_entropy', 'lambda_max', 'lambda_2', 'lambda_gap', 'spectral_fragility', 'mean_abs_corr', 'std_corr', 'corr_entropy', 'cds_mean_last', 'cds_mean_change_window', 'cds_dispersion_last', 'cds_tail_p90_last', 'inflation_rate_USA', 'inflation_rate_ECB', 'inflation_rate_SWITZERLAND', 'inflation_rate_JAPAN', 'inflation_rate_CHINA', 'inflation_rate_ITALY', 'inflation_rate_BD', 'inflation_rate_FRANCE', 'unemployment_rate_ITALY', 'unemployment_rate_USA', 'unemployment_rate_SWITZERLAND', 'unemployment_rate_BD', 'unemployment_rate_FRANCE', 'unemployment_rate_UK', 'unemployment_rate_JAPAN', 'interest_rate_USA', 'interest_rate_ITALY', 'interest_rate_FRANCE', 'interest_rate_BD', 'interest_rate_ECB', 'interest_rate_CHINA', 'market_indices_S&P 500 COMPOSITE - PRICE INDEX', 'market_indices_FTSE 100 - PRICE INDEX', 'market_indices_NIKKEI 225 STOCK AVERAGE - PRICE INDEX', 'market_indices_EURO STOXX 50 - PRICE INDEX', 'market_indices_HANG SENG - PRICE INDEX', 'market_indices_MSCI EM U$ - PRICE INDEX', 'lambda_max_diff1', 'density_diff1', 'corr_entropy_diff1', 'mean_abs_corr_diff1', 'macro_PC1']"
+Gradient Boosting,0.6185224089635855,0.548076923076923,0.3014035087719298,0.7291666666666666,0.41503545390991714,"[array([0.        , 0.04545455, 0.5       , 0.5       , 1.        ]), array([0.        , 0.05555556, 0.16666667, 0.16666667, 0.27777778,
+       0.27777778, 0.33333333, 0.33333333, 0.5       , 0.5       ,
+       0.77777778, 0.77777778, 0.83333333, 0.83333333, 1.        ]), array([0.        , 0.        , 0.07142857, 0.07142857, 0.21428571,
+       0.21428571, 0.35714286, 0.35714286, 0.5       , 0.78571429,
+       0.78571429, 1.        ]), array([0.        , 0.05882353, 0.05882353, 0.29411765, 0.29411765,
+       0.41176471, 0.41176471, 0.52941176, 0.52941176, 0.76470588,
+       0.76470588, 0.94117647, 0.94117647, 1.        ])]","[array([0., 0., 0., 1., 1.]), array([0.   , 0.   , 0.   , 0.125, 0.125, 0.25 , 0.25 , 0.375, 0.375,
+       0.75 , 0.75 , 0.875, 0.875, 1.   , 1.   ]), array([0.        , 0.08333333, 0.08333333, 0.75      , 0.75      ,
+       0.83333333, 0.83333333, 0.91666667, 0.91666667, 0.91666667,
+       1.        , 1.        ]), array([0.        , 0.        , 0.33333333, 0.33333333, 0.55555556,
+       0.55555556, 0.66666667, 0.66666667, 0.77777778, 0.77777778,
+       0.88888889, 0.88888889, 1.        , 1.        ])]","[0.5, 0.5138888888888888, 0.8392857142857143, 0.6209150326797386]","[array([0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 1, 1, 1,
+       0, 0, 0, 0]), array([1, 1, 1, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 1, 1, 1, 0, 0,
+       0, 0, 0, 0]), array([0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 1, 1, 1, 1, 1, 1, 1, 1,
+       1, 1, 0, 1]), array([1, 1, 0, 0, 0, 0, 1, 1, 1, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0,
+       0, 1, 1, 1])]","[array([0.02705653, 0.03878051, 0.99642777, 0.99703065, 0.99833279,
+       0.99394469, 0.25615707, 0.99822344, 0.99806907, 0.99455802,
+       0.09824473, 0.08019773, 0.0880509 , 0.13378412, 0.03287979,
+       0.04793326, 0.22049446, 0.2208989 , 0.91869679, 0.92969426,
+       0.77188935, 0.75508553, 0.99256487, 0.97072721, 0.99664314,
+       0.97957137]), array([0.02319236, 0.02081936, 0.0156508 , 0.01176982, 0.01619819,
+       0.01618247, 0.00864676, 0.00884729, 0.00700865, 0.00720922,
+       0.00523941, 0.00639239, 0.00640945, 0.62025382, 0.67394871,
+       0.64098134, 0.00666013, 0.00705055, 0.01057803, 0.2346945 ,
+       0.03392737, 0.0211657 , 0.02567452, 0.00850089, 0.00899824,
+       0.01677325]), array([0.01524139, 0.46231726, 0.47108806, 0.46278388, 0.5722016 ,
+       0.23242391, 0.71674345, 0.66326622, 0.66326622, 0.76160107,
+       0.80134496, 0.3241966 , 0.78360485, 0.34592513, 0.88146074,
+       0.93796543, 0.87644927, 0.98004119, 0.97876097, 0.77246675,
+       0.68850696, 0.91225071, 0.88843338, 0.81236231, 0.99346166,
+       0.99786128]), array([0.52646796, 0.88734938, 0.13722961, 0.93095062, 0.99727795,
+       0.95946919, 0.99273956, 0.98774378, 0.98715258, 0.95087435,
+       0.97264198, 0.96555802, 0.96381925, 0.93649468, 0.91815138,
+       0.86701439, 0.87701106, 0.83990055, 0.76995944, 0.76443282,
+       0.79582973, 0.58202545, 0.91518792, 0.91934324, 0.93938818,
+       0.7932393 ])]","[array([1.69893578e-04, 1.18343452e-03, 3.99387384e-03, 3.48540306e-02,
+       2.47297341e-03, 4.78272197e-03, 4.37067919e-03, 4.06895727e-03,
+       4.68548050e-05, 1.46194857e-03, 3.99668050e-04, 3.40792798e-04,
+       9.08899679e-03, 9.81076900e-03, 2.27026945e-04, 7.56593518e-03,
+       5.49748868e-05, 1.55708147e-03, 3.84663866e-03, 1.11191045e-03,
+       2.76315408e-03, 8.53376465e-02, 7.15610492e-04, 2.79768294e-03,
+       1.55337872e-03, 2.65470756e-03, 5.83208847e-04, 2.43928215e-03,
+       8.68836555e-02, 1.82342432e-04, 6.56973225e-02, 3.88038675e-05,
+       2.06375923e-02, 0.00000000e+00, 1.12137815e-01, 1.16500828e-01,
+       1.38923906e-01, 5.71559108e-03, 0.00000000e+00, 4.24725658e-04,
+       1.11630623e-03, 3.03083769e-02, 2.52075832e-04, 1.37356364e-04,
+       1.52757767e-03, 1.90617744e-01, 2.67422293e-02, 2.59973816e-03,
+       4.31306201e-04, 8.87087425e-03]), array([1.22920907e-03, 5.79571332e-02, 4.99171040e-02, 3.12440546e-02,
+       4.67267878e-03, 1.57787454e-03, 1.05190263e-02, 1.19682700e-03,
+       7.78970490e-04, 1.97702601e-04, 4.92463045e-05, 6.02133535e-03,
+       4.71618445e-02, 1.54750301e-03, 3.45558407e-03, 2.37831796e-02,
+       3.46434601e-03, 1.15276369e-02, 2.87810079e-03, 2.47688972e-03,
+       2.91057951e-04, 8.07887672e-03, 9.72258737e-02, 2.24210536e-03,
+       6.52810332e-03, 1.25256563e-03, 4.75768791e-04, 5.55114381e-04,
+       7.17998080e-02, 4.57146055e-03, 4.45598205e-02, 4.56910956e-03,
+       8.89268439e-03, 3.42325386e-03, 6.72184292e-02, 1.63909445e-01,
+       1.16014696e-01, 1.03509033e-02, 1.83286796e-03, 4.04964696e-03,
+       3.82443768e-03, 1.74096216e-03, 4.31256492e-03, 2.64725548e-04,
+       1.29562921e-02, 6.69141732e-02, 4.16573965e-04, 2.30017018e-03,
+       1.26243179e-04, 2.76460194e-02]), array([3.85880787e-05, 2.25524234e-02, 3.09927586e-02, 1.77403591e-02,
+       5.31327235e-03, 1.09897862e-02, 4.30559413e-03, 1.42081394e-03,
+       7.87894136e-04, 2.00224126e-03, 5.10524400e-03, 1.57423201e-03,
+       1.42000578e-02, 1.19396484e-03, 5.28818827e-02, 3.94104631e-03,
+       2.17803695e-02, 3.53771297e-02, 9.91835258e-03, 1.43364138e-03,
+       1.29624455e-03, 3.81187834e-02, 5.03630769e-03, 7.93715755e-03,
+       2.47736051e-03, 1.18938918e-03, 6.25217259e-02, 2.81227004e-03,
+       2.20296171e-03, 3.68648408e-03, 2.52290842e-02, 5.12337018e-03,
+       5.38982246e-03, 2.57350945e-02, 3.96644689e-04, 4.47013029e-02,
+       5.66573404e-02, 1.61223356e-01, 5.16813863e-03, 0.00000000e+00,
+       4.84427162e-02, 5.52770666e-04, 4.48004938e-02, 1.81868827e-03,
+       5.14208153e-03, 1.64210178e-03, 3.79689054e-02, 1.02126190e-01,
+       1.01671107e-03, 7.76914487e-04, 3.10557680e-02, 2.42041691e-02]), array([7.87111154e-05, 1.21984098e-02, 5.57751252e-02, 1.13703408e-02,
+       6.91240955e-03, 8.45981093e-03, 2.07235727e-04, 0.00000000e+00,
+       4.34880203e-03, 6.49856505e-03, 3.71331410e-03, 5.61779540e-02,
+       1.76338673e-02, 6.50504800e-03, 3.73841417e-05, 1.75257483e-02,
+       1.92592987e-02, 4.60091501e-02, 1.92110578e-02, 4.40076011e-03,
+       3.96829152e-03, 4.14827303e-02, 2.51061998e-02, 5.55330621e-03,
+       9.35664685e-03, 1.31341230e-03, 1.14640474e-01, 6.98734467e-03,
+       1.34283856e-03, 6.42282038e-03, 3.53401605e-02, 9.57583032e-04,
+       4.62972630e-02, 7.32724916e-02, 5.18022881e-05, 1.89134142e-03,
+       1.15655176e-03, 1.72021378e-02, 1.34414039e-01, 2.53317730e-04,
+       2.07049256e-04, 8.53366934e-03, 5.30846937e-03, 4.63358594e-03,
+       6.07748362e-03, 5.49652828e-05, 3.12290369e-03, 9.66309660e-02,
+       2.68102003e-04, 3.02013917e-04, 2.78651894e-02, 2.36618567e-02])]","[['n_nodes', 'n_edges', 'density', 'giant_component_ratio', 'avg_clustering', 'avg_shortest_path_length', 'degree_entropy', 'lambda_max', 'lambda_2', 'lambda_gap', 'spectral_fragility', 'mean_abs_corr', 'std_corr', 'corr_entropy', 'cds_mean_last', 'cds_mean_change_window', 'cds_dispersion_last', 'cds_tail_p90_last', 'inflation_rate_USA', 'inflation_rate_ECB', 'inflation_rate_SWITZERLAND', 'inflation_rate_JAPAN', 'inflation_rate_CHINA', 'inflation_rate_ITALY', 'inflation_rate_BD', 'inflation_rate_FRANCE', 'unemployment_rate_ITALY', 'unemployment_rate_USA', 'unemployment_rate_SWITZERLAND', 'unemployment_rate_BD', 'unemployment_rate_FRANCE', 'unemployment_rate_UK', 'unemployment_rate_JAPAN', 'interest_rate_USA', 'interest_rate_ITALY', 'interest_rate_FRANCE', 'interest_rate_BD', 'interest_rate_ECB', 'interest_rate_CHINA', 'market_indices_S&P 500 COMPOSITE - PRICE INDEX', 'market_indices_FTSE 100 - PRICE INDEX', 'market_indices_NIKKEI 225 STOCK AVERAGE - PRICE INDEX', 'market_indices_EURO STOXX 50 - PRICE INDEX', 'market_indices_HANG SENG - PRICE INDEX', 'market_indices_MSCI EM U$ - PRICE INDEX', 'lambda_max_diff1', 'density_diff1', 'corr_entropy_diff1', 'mean_abs_corr_diff1', 'macro_PC1'], ['n_nodes', 'n_edges', 'density', 'giant_component_ratio', 'avg_clustering', 'avg_shortest_path_length', 'degree_entropy', 'lambda_max', 'lambda_2', 'lambda_gap', 'spectral_fragility', 'mean_abs_corr', 'std_corr', 'corr_entropy', 'cds_mean_last', 'cds_mean_change_window', 'cds_dispersion_last', 'cds_tail_p90_last', 'inflation_rate_USA', 'inflation_rate_ECB', 'inflation_rate_SWITZERLAND', 'inflation_rate_JAPAN', 'inflation_rate_CHINA', 'inflation_rate_ITALY', 'inflation_rate_BD', 'inflation_rate_FRANCE', 'unemployment_rate_ITALY', 'unemployment_rate_USA', 'unemployment_rate_SWITZERLAND', 'unemployment_rate_BD', 'unemployment_rate_FRANCE', 'unemployment_rate_UK', 'unemployment_rate_JAPAN', 'interest_rate_USA', 'interest_rate_ITALY', 'interest_rate_FRANCE', 'interest_rate_BD', 'interest_rate_ECB', 'interest_rate_CHINA', 'market_indices_S&P 500 COMPOSITE - PRICE INDEX', 'market_indices_FTSE 100 - PRICE INDEX', 'market_indices_NIKKEI 225 STOCK AVERAGE - PRICE INDEX', 'market_indices_EURO STOXX 50 - PRICE INDEX', 'market_indices_HANG SENG - PRICE INDEX', 'market_indices_MSCI EM U$ - PRICE INDEX', 'lambda_max_diff1', 'density_diff1', 'corr_entropy_diff1', 'mean_abs_corr_diff1', 'macro_PC1'], ['n_nodes', 'n_edges', 'density', 'giant_component_ratio', 'avg_clustering', 'avg_shortest_path_length', 'degree_entropy', 'lambda_max', 'lambda_2', 'lambda_gap', 'spectral_fragility', 'mean_abs_corr', 'std_corr', 'corr_entropy', 'cds_mean_last', 'cds_mean_change_window', 'cds_dispersion_last', 'cds_tail_p90_last', 'inflation_rate_USA', 'inflation_rate_ECB', 'inflation_rate_SWITZERLAND', 'inflation_rate_JAPAN', 'inflation_rate_CHINA', 'inflation_rate_ITALY', 'inflation_rate_BD', 'inflation_rate_FRANCE', 'unemployment_rate_ITALY', 'unemployment_rate_USA', 'unemployment_rate_SWITZERLAND', 'unemployment_rate_BD', 'unemployment_rate_FRANCE', 'unemployment_rate_UK', 'unemployment_rate_JAPAN', 'unemployment_rate_CHINA', 'interest_rate_USA', 'interest_rate_ITALY', 'interest_rate_FRANCE', 'interest_rate_BD', 'interest_rate_ECB', 'interest_rate_SWITZERLAND', 'interest_rate_CHINA', 'market_indices_S&P 500 COMPOSITE - PRICE INDEX', 'market_indices_FTSE 100 - PRICE INDEX', 'market_indices_NIKKEI 225 STOCK AVERAGE - PRICE INDEX', 'market_indices_EURO STOXX 50 - PRICE INDEX', 'market_indices_HANG SENG - PRICE INDEX', 'market_indices_MSCI EM U$ - PRICE INDEX', 'lambda_max_diff1', 'density_diff1', 'corr_entropy_diff1', 'mean_abs_corr_diff1', 'macro_PC1'], ['n_nodes', 'n_edges', 'density', 'giant_component_ratio', 'avg_clustering', 'avg_shortest_path_length', 'degree_entropy', 'lambda_max', 'lambda_2', 'lambda_gap', 'spectral_fragility', 'mean_abs_corr', 'std_corr', 'corr_entropy', 'cds_mean_last', 'cds_mean_change_window', 'cds_dispersion_last', 'cds_tail_p90_last', 'inflation_rate_USA', 'inflation_rate_ECB', 'inflation_rate_SWITZERLAND', 'inflation_rate_JAPAN', 'inflation_rate_CHINA', 'inflation_rate_ITALY', 'inflation_rate_BD', 'inflation_rate_FRANCE', 'unemployment_rate_ITALY', 'unemployment_rate_USA', 'unemployment_rate_SWITZERLAND', 'unemployment_rate_BD', 'unemployment_rate_FRANCE', 'unemployment_rate_UK', 'unemployment_rate_JAPAN', 'unemployment_rate_CHINA', 'interest_rate_USA', 'interest_rate_ITALY', 'interest_rate_FRANCE', 'interest_rate_BD', 'interest_rate_ECB', 'interest_rate_SWITZERLAND', 'interest_rate_CHINA', 'market_indices_S&P 500 COMPOSITE - PRICE INDEX', 'market_indices_FTSE 100 - PRICE INDEX', 'market_indices_NIKKEI 225 STOCK AVERAGE - PRICE INDEX', 'market_indices_EURO STOXX 50 - PRICE INDEX', 'market_indices_HANG SENG - PRICE INDEX', 'market_indices_MSCI EM U$ - PRICE INDEX', 'lambda_max_diff1', 'density_diff1', 'corr_entropy_diff1', 'mean_abs_corr_diff1', 'macro_PC1']]","[{'fpr': array([0.        , 0.04545455, 0.5       , 0.5       , 1.        ]), 'tpr': array([0., 0., 0., 1., 1.]), 'auc': 0.5}, {'fpr': array([0.        , 0.05555556, 0.16666667, 0.16666667, 0.27777778,
+       0.27777778, 0.33333333, 0.33333333, 0.5       , 0.5       ,
+       0.77777778, 0.77777778, 0.83333333, 0.83333333, 1.        ]), 'tpr': array([0.   , 0.   , 0.   , 0.125, 0.125, 0.25 , 0.25 , 0.375, 0.375,
+       0.75 , 0.75 , 0.875, 0.875, 1.   , 1.   ]), 'auc': 0.5138888888888888}, {'fpr': array([0.        , 0.        , 0.07142857, 0.07142857, 0.21428571,
+       0.21428571, 0.35714286, 0.35714286, 0.5       , 0.78571429,
+       0.78571429, 1.        ]), 'tpr': array([0.        , 0.08333333, 0.08333333, 0.75      , 0.75      ,
+       0.83333333, 0.83333333, 0.91666667, 0.91666667, 0.91666667,
+       1.        , 1.        ]), 'auc': 0.8392857142857143}, {'fpr': array([0.        , 0.05882353, 0.05882353, 0.29411765, 0.29411765,
+       0.41176471, 0.41176471, 0.52941176, 0.52941176, 0.76470588,
+       0.76470588, 0.94117647, 0.94117647, 1.        ]), 'tpr': array([0.        , 0.        , 0.33333333, 0.33333333, 0.55555556,
+       0.55555556, 0.66666667, 0.66666667, 0.77777778, 0.77777778,
+       0.88888889, 0.88888889, 1.        , 1.        ]), 'auc': 0.6209150326797386}]","[0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 1 1 1 1 0 0 0 0 1 1 1 1 0 0 0 0 0 0 0
+ 0 0 0 0 0 1 1 1 1 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 1 1 1 1 1 1 1 1 1
+ 1 1 0 1 1 1 0 0 0 0 1 1 1 1 0 0 0 0 0 0 0 0 0 0 0 0 0 1 1 1]","[0.02705653 0.03878051 0.99642777 0.99703065 0.99833279 0.99394469
+ 0.25615707 0.99822344 0.99806907 0.99455802 0.09824473 0.08019773
+ 0.0880509  0.13378412 0.03287979 0.04793326 0.22049446 0.2208989
+ 0.91869679 0.92969426 0.77188935 0.75508553 0.99256487 0.97072721
+ 0.99664314 0.97957137 0.02319236 0.02081936 0.0156508  0.01176982
+ 0.01619819 0.01618247 0.00864676 0.00884729 0.00700865 0.00720922
+ 0.00523941 0.00639239 0.00640945 0.62025382 0.67394871 0.64098134
+ 0.00666013 0.00705055 0.01057803 0.2346945  0.03392737 0.0211657
+ 0.02567452 0.00850089 0.00899824 0.01677325 0.01524139 0.46231726
+ 0.47108806 0.46278388 0.5722016  0.23242391 0.71674345 0.66326622
+ 0.66326622 0.76160107 0.80134496 0.3241966  0.78360485 0.34592513
+ 0.88146074 0.93796543 0.87644927 0.98004119 0.97876097 0.77246675
+ 0.68850696 0.91225071 0.88843338 0.81236231 0.99346166 0.99786128
+ 0.52646796 0.88734938 0.13722961 0.93095062 0.99727795 0.95946919
+ 0.99273956 0.98774378 0.98715258 0.95087435 0.97264198 0.96555802
+ 0.96381925 0.93649468 0.91815138 0.86701439 0.87701106 0.83990055
+ 0.76995944 0.76443282 0.79582973 0.58202545 0.91518792 0.91934324
+ 0.93938818 0.7932393 ]","[0.00069955 0.02957028 0.02695549 0.03304904 0.00357283 0.0031803
+ 0.00744485 0.00263289 0.00041291 0.00082983 0.00022446 0.00318106
+ 0.02812542 0.00567914 0.00184131 0.01567456 0.00175966 0.00654236
+ 0.00336237 0.0017944  0.00152711 0.04670826 0.04897074 0.00251989
+ 0.00404074 0.00195364 0.00052949 0.0014972  0.07934173 0.0023769
+ 0.05512857 0.00230396 0.01476514 0.00171163 0.08967812 0.14020514
+ 0.1274693  0.00803325 0.00091643 0.00223719 0.00247037 0.01602467
+ 0.00228232 0.00020104 0.00724193 0.12876596 0.0135794  0.00244995
+ 0.00027877 0.01825845]","['n_nodes', 'n_edges', 'density', 'giant_component_ratio', 'avg_clustering', 'avg_shortest_path_length', 'degree_entropy', 'lambda_max', 'lambda_2', 'lambda_gap', 'spectral_fragility', 'mean_abs_corr', 'std_corr', 'corr_entropy', 'cds_mean_last', 'cds_mean_change_window', 'cds_dispersion_last', 'cds_tail_p90_last', 'inflation_rate_USA', 'inflation_rate_ECB', 'inflation_rate_SWITZERLAND', 'inflation_rate_JAPAN', 'inflation_rate_CHINA', 'inflation_rate_ITALY', 'inflation_rate_BD', 'inflation_rate_FRANCE', 'unemployment_rate_ITALY', 'unemployment_rate_USA', 'unemployment_rate_SWITZERLAND', 'unemployment_rate_BD', 'unemployment_rate_FRANCE', 'unemployment_rate_UK', 'unemployment_rate_JAPAN', 'interest_rate_USA', 'interest_rate_ITALY', 'interest_rate_FRANCE', 'interest_rate_BD', 'interest_rate_ECB', 'interest_rate_CHINA', 'market_indices_S&P 500 COMPOSITE - PRICE INDEX', 'market_indices_FTSE 100 - PRICE INDEX', 'market_indices_NIKKEI 225 STOCK AVERAGE - PRICE INDEX', 'market_indices_EURO STOXX 50 - PRICE INDEX', 'market_indices_HANG SENG - PRICE INDEX', 'market_indices_MSCI EM U$ - PRICE INDEX', 'lambda_max_diff1', 'density_diff1', 'corr_entropy_diff1', 'mean_abs_corr_diff1', 'macro_PC1']"
